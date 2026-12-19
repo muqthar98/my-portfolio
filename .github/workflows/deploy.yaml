@@ -2,7 +2,7 @@ name: Publish React App
 
 on:
   push:
-    branches: [develop]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
