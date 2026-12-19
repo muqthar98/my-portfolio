@@ -13,7 +13,7 @@ const CATEGORIES: { id: Project['category'] | 'all'; label: string }[] = [
   { id: 'web', label: 'Web' },
   { id: 'mobile', label: 'Mobile' },
   { id: 'systems', label: 'Systems' },
-  { id: 'tooling', label: 'Tooling' },
+  { id: 'tooling', label: 'Tooling' }
 ]
 
 export function Projects() {
